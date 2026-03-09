@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>  
+    <link rel="stylesheet" type="text/css" href="COM321.css">
+<title></title>
+</head>
+<body>
+    <main>
+        <div class="container navigation"> <!--would like to add valdation to force all pages required but cannot work it out-->
+            <button type="submit" form="formPersonal" onclick="location.href='personalDetails.html'">Personal Details</button>
+            <button type="submit" form="formPersonal" onclick="location.href='bankingInfo.html'">Banking Information</button>
+            <button type="submit"  form="formPersonal" onclick="location.href='costs.html'">Estimated Costs</button>
+        </div>
+        <div class="container2">
+            <form id = "formPersonal" action="costs.html" method="post">
+            <div class="row">
+                <div class="elementT">
+                    <h2><em>Banking Information</em></h2>
+                    <p>Please provide the following information with * attached</p>
+                </div>
+            </div>
+                <div class="row">
+                    <div class="element">
+                        <label>Bank Name</label>
+                        <textarea placeholder="Your Banks Name"></textarea> <!--BANK NAME-->
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="element">
+                        <label>Bank Address</label>
+                        <textarea  placeholder="Your Banks Address"></textarea> <!--ADRESS OF BANK-->
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="element">
+                        <label>Account Holder Name*</label>
+                        <textarea  placeholder="Account holder Name" required></textarea> <!--ADRESS OF BANK-->
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="element">
+                        <label>Sort Code*</label>
+                        <input type="number" required placeholder="123456"> <!--soRT CODE-->
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="element">
+                        <label>Account Number*</label>
+                        <input type="number" required placeholder="1234-5678-9101"> <!--ACCOUNT NUMBER-->
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="element">
+                        <label>Is this a non-UK Bank? (Check if Yes)</label>
+                        <input type="checkbox" id="check">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="element" id="iban">
+                        <label>IBAN Number* <em>(NON UK BANKS ONLY)</em></label>
+                        <input type="number" id="ibanNeeded"> <!-- IBAN NUMBER -->
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="element" id="swift">
+                        <label>SWIFT/BIC Code* <em>(NON UK BANKS ONLY)</em></label>
+                        <input type="number" id="swiftNeeded"> <!-- SWIFT/BIC CODE -->
+                    </div>
+                </div>
+                <!--IBANS AND SWIFT FOR NON UK BANKS ONLY-->
+            </form>
+        </div>
+         <div class="container navigation">
+            <button type="submit" form="formPersonal">Next</button>
+        </div>
+    </main>
+    <script src="checkbox.js"></script>
+</body>
+</html>

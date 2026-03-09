@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>  
+    <link rel="stylesheet" type="text/css" href="COM321.css">
+<title></title>
+</head>
+<body>
+    <main>
+        <div class="container navigation"> <!--would like to add valdation to force all pages required but cannot work it out-->
+            <button class="sectionButtons" form="formPersonal" onclick="location.href='personalDetails.html'">Personal Details</button>
+            <button class="sectionButtons" form="formPersonal" onclick="location.href='bankingInfo.html'">Banking Information</button>
+            <button class="sectionButtons" form="formPersonal" onclick="location.href='costs.html'">Estimated Costs</button>
+        </div>
+    <div class="container2">
+        <form id="formPersonal" action="bankingInfo.html" method="post">
+            <div class="row">
+                <div class="elementT">
+                    <h2><em>Personal Details</em></h2>
+                    <p>Please provide the following information with * attached</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="element">
+                    <label for="paNumber" >PA Number*</label>
+                    <input type="number" placeholder="123456" required>
+                </div>
+                <div class="element">
+                    <label>Student Number*</label>
+                    <input type="text" pattern="B[0-9]+" placeholder="B0XXXXXXXX" required>
+                </div> 
+            </div>
+
+            <div class="row">
+                <div class="element">
+                    <label>First Name*</label>
+                    <input type="text" placeholder="John" required>
+                    </div>
+                <div class="element">
+                    <label>Middle Name</label>
+                    <input type="text" placeholder="dobby">
+                </div>
+                <div class="element">
+                    <label>Last Name</label>
+                    <input type="text" placeholder="doe">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="element">
+                    <label>Email* </label>
+                    <input type="email" required placeholder="John.doe@domain.com">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="element">
+                    <label>School*</label>
+                    <select id="schoolOptions" required>
+                        <option value="" disabled selected>Select</option>
+                        <option value="op1">School of Engineering</option>
+                        <option value="op2">School of Computing</option>
+                        <option value="op3">School of Health Sciences</option>
+                        <option value="Other">OTHER</option>
+                    </select>
+                </div>
+            </div>
+            <div class="row">
+                <div class="element">
+                    <input type="text" id="schoolOtherInput" placeholder="Please Specify other">
+                </div>
+            </div>
+            <div class="row">
+                <div class="element">
+                    <label>Purpose of Visit*</label>
+                    <select id="vistOptions" required>
+                        <option value="" disabled selected>Select</option>
+                        <option value="op1">Class Trip</option>
+                        <option value="op2">Academic Research</option>
+                        <option value="op3">Attend Workshop</option>
+                        <option value="Other">OTHER</option>
+                    </select>
+                </div>
+            </div>
+            <div class="row">
+                <div class="element">
+                    <input type="text" id="purposeOtherInput" placeholder="Please Specify other">
+                 </div>
+            </div>
+            <div class="row">
+                <div class="element">
+                    <label>Place to Visit*</label>
+                    <textarea placeholder="Address/Event Name" required></textarea>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="element">
+                    <label>Begianning Date*</label>
+                    <input type="date" required>
+                </div>
+                <div class="element">
+                    <label>Return Date*</label>
+                    <input type="date" required>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <div class="container navigation">
+        <button type="submit" form="formPersonal">Next</button>
+    </div>
+    </main>
+    <!--PERSONAL INFO FORM CONFIRM -->
+    <script src="other.js"></script>
+</body>
+</html>

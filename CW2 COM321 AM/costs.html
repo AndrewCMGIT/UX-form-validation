@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>  
+    <link rel="stylesheet" type="text/css" href="COM321.css">
+<title></title>
+</head>
+<body> 
+    <main>
+        <div class="container navigation"><!--would like to add valdation to force all pages required but cannot work it out-->
+            <button form="formPersonal" onclick="location.href='personalDetails.html'">Personal Details</button>
+            <button form="formPersonal" onclick="location.href='bankingInfo.html'">Banking Information</button>
+            <button form="formPersonal" onclick="location.href='costs.html'">Estimated Costs</button>
+        </div>
+        <div class="container2">
+            <form id = "formPersonal" action="thankYou.html" method="post">
+                <!--ESTIMATED COSTS--> 
+            <div class="row">
+                <div class="elementT">
+                    <h2><em>Estimated Costs</em></h2>
+                    <p>Please provide the following information with * attached</p>
+                </div>
+            </div>
+                <div class="row">
+                    <div class="element">
+                        <label>Course fee (£)*</label>   
+                        <input type="number" placeholder="if there is a fee to your course/even please list otherwise write N/A" required> <!--course fee-->
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="element">
+                        <label>Accomdation Type*</label> 
+                        <input type="text" required placeholder="if you plane on coming back same day please list N/A"><!--AcCOMMODATION-->
+                    </div>
+                </div>
+                    <div class="row">
+                    <div class="element">
+                        <label>Accomdation Price*</label> 
+                        <input type="text" required placeholder="Maximum £120 a night"><!--AcCOMMODATION-->
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="element">
+                        <label>Subsistence</label> 
+                        <input type="number" placeholder="Maximum of £25 a day"> <!--SUBSISTENCE-->
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="element">
+                        <label>Travel Type* (if multiple selct other and list)</label>
+                        <select id="travelOptions" required>
+                            <option value="" disabled selected>Select</option>
+                            <option value="op1">Air Travel</option>
+                            <option value="op2">Boat Travel</option>
+                            <option value="op3">Car Travel</option>
+                            <option value="Other">OTHER</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="element">
+                        <input type="text" id="travelOtherInput" placeholder="Please Specify other">
+                    </div>
+                </div>
+<!--RAIL TRAVEL-->
+                <div class="row">
+                    <div class="element">
+                        <label>Travel Fees (£)*</label>
+                        <input type="number" required placeholder="Please list ticket costs and car fees"> <!--TAXI/BUS FEES-->
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="element">
+                        <label>Sundries (small expensises) please list</label>
+                        <input type="number" placeholder="Please list any items you may require e.g. pens/paper event materials etc"> <!--sundries (small expensises)-->
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="element">
+                        <label>Cost Code*</label>
+                        <select required>
+                            <option value="" disabled selected>Select</option>
+                            <option value="op1">T1020</option>
+                            <option value="op2">T1022</option>
+                            <option value="op3">T1022.5</option>
+                            <option value="op4">T1022.7</option>
+                        </select>
+                    </div>
+                    <div class="element">
+                        <label>Nominal Code*</label>
+                        <select required>
+                            <option value="" disabled selected>Select</option>
+                            <option value="op1">80100</option>
+                            <option value="op2">80200</option>
+                            <option value="op3">80300</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="element">
+                        <p><em>To finish off please provide your signeture and the date of completion</em></p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="element">
+                        <label>Signeture*</label>
+                        <input type="text" placeholder="John Doe" required>
+                    </div>
+                    <div class="element">
+                        <label>Date*</label>
+                        <input type="date" required>
+                    </div> 
+                </div>
+            </form>
+            <!--CHECKBOX T&Cs-->
+        </div>
+        <div class="container navigation">
+            <button type="submit" form="formPersonal">Submit Application</button>
+        </div>
+    </main>
+    <script src="othercost.js"></script>
+</body>
+</html>
